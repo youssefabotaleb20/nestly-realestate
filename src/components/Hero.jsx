@@ -51,7 +51,7 @@ export default function Hero({ home, onHome, query, onQuery, deal, onDeal }) {
           <form onSubmit={search} role="search" className="mt-6 flex max-w-[34rem] flex-col gap-2 sm:flex-row">
             <label className="flex flex-1 items-center rounded-lg bg-plaster text-[#10241a]">
               <span className="sr-only">Area or type of home</span>
-              <input type="search" value={query} onChange={(e) => onQuery(e.target.value)} placeholder="Zamalek, studio, garden" className="w-full rounded-lg bg-transparent px-4 py-3.5 placeholder:text-[#56655c]" />
+              <input type="search" value={query} onChange={(e) => onQuery(e.target.value)} placeholder="Try Zamalek" className="w-full rounded-lg bg-transparent px-4 py-3.5 placeholder:text-[#56655c]" />
             </label>
             <label className="flex rounded-lg bg-plaster text-[#10241a]">
               <span className="sr-only">Buy or rent</span>

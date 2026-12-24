@@ -36,7 +36,7 @@
 
 /* The range input is invisible and sits on top of the drawn arc, so dragging, tapping and the arrow
    keys all come from the browser. Half a thumb of overhang on each side lines the two up. */
-.sun-range { --thumb: 44px; position: absolute; top: 0; left: calc(var(--thumb) / -2); width: calc(100% + var(--thumb)); height: 100%; margin: 0; opacity: 0; cursor: grab; appearance: none; touch-action: pan-y; }
+.sun-range { --thumb: 40px; position: absolute; top: 0; left: calc(var(--thumb) / -2); width: calc(100% + var(--thumb)); height: 100%; margin: 0; opacity: 0; cursor: grab; appearance: none; touch-action: pan-y; }
 .sun-range:active { cursor: grabbing; }
 .sun-range::-webkit-slider-thumb { appearance: none; width: var(--thumb); height: 180px; }
 .sun-range::-moz-range-thumb { width: var(--thumb); height: 180px; border: 0; }
