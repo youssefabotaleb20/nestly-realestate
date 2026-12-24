@@ -1,63 +1,45 @@
-# 🏠 Nestly — Real Estate Platform (Portfolio Project 2)
+# Nestly
 
-A modern real estate listing platform built with **React + Vite + Tailwind CSS**,
-with a PHP backend for property search and enquiry handling.
+A property site where every home is a 3D model and you can drag the sun through the day to see which rooms it reaches. It is a **portfolio project**: the homes, prices and agents are invented.
 
-**Live demo:** https://youssefabotaleb20.github.io/nestly-realestate/ · Part of [Youssef Abotaleb's portfolio](https://youssefabotaleb20.github.io/Portfolio/)
+**Live demo:** https://youssefabotaleb20.github.io/nestly-realestate/
 
+Part of [Youssef Abotaleb's portfolio](https://youssefabotaleb20.github.io/Portfolio/).
+
+## What it does
+
+- Six homes, each built in 3D from a floor plan written in metres, with walls, windows, doors and furniture.
+- One sun for the whole page. Its path is calculated for Cairo, sunlight only gets in through the windows, and the page changes colour with the sky. After sunset the lamps come on.
+- "Play the day" runs from sunrise to night, and the big model turns by dragging or with the arrow keys.
+- "Show at the same scale" shrinks the models to their true sizes next to each other.
+- Search, sale and rent filters, and saved homes (kept in the browser).
+- A notice that this is a portfolio project, once per browser session and always in the footer.
 
 ## Stack
-- **Frontend:** React 18, Vite 5, Tailwind CSS 3, Framer Motion
-- **Backend:** PHP 8+ (properties + enquiry API)
-- **Fonts:** Syne, Instrument Sans (Google Fonts)
 
-## Getting Started
+React 18, Vite 5, Tailwind CSS 3, three.js, Framer Motion, and Instrument Sans (self-hosted). There is a small optional PHP endpoint for local use.
 
-### 1. Install dependencies
+## Run it locally
+
 ```bash
 npm install
+npm run dev      # http://localhost:5173
+npm run build    # production build in dist/
+npm run preview  # serve the build
 ```
 
-### 2. Run the frontend
-```bash
-npm run dev
-# → http://localhost:5173
-```
+Optional API over the same data: `php -S localhost:8000 -t api/`, then open http://localhost:8000/properties.php.
 
-### 3. Run the PHP API (optional)
-```bash
-php -S localhost:8000 -t api/
-```
+## Environment variables
 
-### 4. Build for production
-```bash
-npm run build
-```
+None.
 
-## Project Structure
-```
-nestly-realestate/
-├── api/
-│   └── properties.php       ← Properties list + enquiry endpoint
-├── src/
-│   ├── components/
-│   │   ├── Navbar.jsx
-│   │   ├── Hero.jsx
-│   │   ├── Marquee.jsx
-│   │   ├── PropertyCard.jsx
-│   │   ├── Listings.jsx
-│   │   ├── Agents.jsx
-│   │   └── Footer.jsx
-│   ├── App.jsx
-│   ├── main.jsx
-│   └── index.css
-├── index.html
-├── vite.config.js
-├── tailwind.config.js
-└── package.json
-```
+## Deploy
 
-## Customisation
-- Add real properties in `src/components/Listings.jsx` or wire up to the PHP API
-- Replace agent photos with real headshots
-- Configure MySQL in `api/properties.php` to serve dynamic listings
+`npm run deploy` builds the site and pushes `dist/` to the `gh-pages` branch, which GitHub Pages serves. Merging to `main` does not change the live site.
+
+## Change a home
+
+Edit `src/data/homes.json`. Each room is a name, a type and one or more `[x, y, width, depth]` rectangles in metres; `bearing` is the compass direction that the top of the plan points to. Walls, windows, floor area and sun times follow from that. Then run `npm run dev`, open `/posters.html` and save the new still pictures into `src/assets/models/`.
+
+How it fits together: [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md).

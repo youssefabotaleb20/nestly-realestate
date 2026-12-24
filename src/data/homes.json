@@ -1,0 +1,132 @@
+[
+  {
+    "id": "nile-front-flat", "name": "Nile-front flat", "area": "Garden City", "city": "Cairo",
+    "deal": "sale", "price": 15000000, "luxury": true, "beds": 6, "baths": 5, "agent": "karim",
+    "line": "The whole river side is living room and terrace. A light shaft brings daylight to the middle.",
+    "bearing": 270, "main": "up",
+    "rooms": [
+      { "name": "terrace", "type": "deck", "rects": [[0, -3, 30, 3]] },
+      { "name": "living room", "type": "living", "rects": [[6, 0, 16, 9]] },
+      { "name": "main bedroom", "type": "bed", "rects": [[0, 0, 6, 6]] },
+      { "name": "main bathroom", "type": "bath", "rects": [[0, 6, 6, 3]] },
+      { "name": "second bedroom", "type": "bed", "rects": [[22, 0, 5, 9]] },
+      { "name": "second bathroom", "type": "bath", "rects": [[27, 0, 3, 5]] },
+      { "name": "dressing room", "type": "store", "rects": [[27, 5, 3, 4]] },
+      { "name": "hall", "type": "hall", "rects": [[0, 9, 30, 2], [4, 11, 4, 4], [14, 11, 2, 4], [22, 11, 2, 4]] },
+      { "name": "third bathroom", "type": "bath", "rects": [[0, 11, 4, 4]] },
+      { "name": "fourth bathroom", "type": "bath", "rects": [[8, 11, 3, 4]] },
+      { "name": "light shaft", "type": "shaft", "rects": [[11, 11, 3, 4]] },
+      { "name": "fifth bathroom", "type": "bath", "rects": [[16, 11, 6, 4]] },
+      { "name": "third bedroom", "type": "bed", "rects": [[0, 15, 6, 7]] },
+      { "name": "fourth bedroom", "type": "bed", "rects": [[6, 15, 6, 7]] },
+      { "name": "fifth bedroom", "type": "bed", "rects": [[12, 15, 6, 7]] },
+      { "name": "sixth bedroom", "type": "bed", "rects": [[18, 15, 6, 7]] },
+      { "name": "kitchen", "type": "kitchen", "rects": [[24, 11, 6, 6]] },
+      { "name": "laundry", "type": "store", "rects": [[24, 17, 6, 5]] }
+    ],
+    "doors": [["terrace", "living room"], ["living room", "hall"], ["main bedroom", "living room"], ["main bedroom", "main bathroom"], ["second bedroom", "hall"], ["second bedroom", "second bathroom"], ["second bedroom", "dressing room"], ["hall", "third bathroom"], ["hall", "fourth bathroom"], ["hall", "fifth bathroom"], ["hall", "third bedroom"], ["hall", "fourth bedroom"], ["hall", "fifth bedroom"], ["hall", "sixth bedroom"], ["hall", "kitchen"], ["kitchen", "laundry"]],
+    "open": []
+  },
+  {
+    "id": "pool-villa", "name": "Villa with a pool", "area": "Sheikh Zayed", "city": "Giza",
+    "deal": "sale", "price": 8500000, "luxury": true, "beds": 5, "baths": 4, "agent": "omar",
+    "line": "One floor, with the living room opening straight onto the pool.",
+    "bearing": 45, "main": "down",
+    "rooms": [
+      { "name": "first bedroom", "type": "bed", "rects": [[0, 0, 5, 6]] },
+      { "name": "first bathroom", "type": "bath", "rects": [[5, 0, 2, 6]] },
+      { "name": "second bedroom", "type": "bed", "rects": [[7, 0, 5, 6]] },
+      { "name": "second bathroom", "type": "bath", "rects": [[12, 0, 2, 6]] },
+      { "name": "third bedroom", "type": "bed", "rects": [[14, 0, 5, 6]] },
+      { "name": "kitchen", "type": "kitchen", "rects": [[19, 0, 5, 6]] },
+      { "name": "hall", "type": "hall", "rects": [[0, 6, 24, 2]] },
+      { "name": "main bedroom", "type": "bed", "rects": [[0, 8, 6, 6]] },
+      { "name": "main bathroom", "type": "bath", "rects": [[0, 14, 3, 4]] },
+      { "name": "dressing room", "type": "store", "rects": [[3, 14, 3, 4]] },
+      { "name": "living room", "type": "living", "rects": [[6, 8, 12, 10]] },
+      { "name": "guest bedroom", "type": "bed", "rects": [[18, 8, 6, 6]] },
+      { "name": "guest bathroom", "type": "bath", "rects": [[18, 14, 3, 4]] },
+      { "name": "laundry", "type": "store", "rects": [[21, 14, 3, 4]] },
+      { "name": "pool deck", "type": "deck", "rects": [[3, 18, 18, 7]] },
+      { "name": "pool", "type": "pool", "rects": [[7, 20, 10, 4]] }
+    ],
+    "doors": [["hall", "first bedroom"], ["hall", "first bathroom"], ["hall", "second bedroom"], ["hall", "second bathroom"], ["hall", "third bedroom"], ["hall", "kitchen"], ["hall", "main bedroom"], ["main bedroom", "main bathroom"], ["main bedroom", "dressing room"], ["hall", "living room"], ["hall", "guest bedroom"], ["guest bedroom", "guest bathroom"], ["guest bedroom", "laundry"], ["living room", "pool deck"]],
+    "open": []
+  },
+  {
+    "id": "north-flat", "name": "Top-floor flat", "area": "Zamalek", "city": "Cairo",
+    "deal": "rent", "price": 18000, "luxury": false, "beds": 3, "baths": 2, "agent": "sara",
+    "line": "Living and dining share the cool side of the building, with a terrace along it.",
+    "bearing": 0, "main": "up",
+    "rooms": [
+      { "name": "terrace", "type": "deck", "rects": [[0, -2, 8, 2]] },
+      { "name": "living room", "type": "living", "rects": [[0, 0, 8, 6], [8, 4, 7, 2]] },
+      { "name": "kitchen", "type": "kitchen", "rects": [[8, 0, 4, 4]] },
+      { "name": "main bathroom", "type": "bath", "rects": [[12, 0, 3, 4]] },
+      { "name": "hall", "type": "hall", "rects": [[0, 6, 15, 2]] },
+      { "name": "main bedroom", "type": "bed", "rects": [[0, 8, 5, 6]] },
+      { "name": "second bedroom", "type": "bed", "rects": [[5, 8, 4, 6]] },
+      { "name": "second bathroom", "type": "bath", "rects": [[9, 8, 2, 3]] },
+      { "name": "store", "type": "store", "rects": [[9, 11, 2, 3]] },
+      { "name": "third bedroom", "type": "bed", "rects": [[11, 8, 4, 6]] }
+    ],
+    "doors": [["terrace", "living room"], ["kitchen", "living room"], ["main bathroom", "living room"], ["living room", "hall"], ["hall", "main bedroom"], ["hall", "second bedroom"], ["hall", "second bathroom"], ["hall", "third bedroom"], ["second bedroom", "store"]],
+    "open": [["kitchen", "living room"]]
+  },
+  {
+    "id": "garden-flat", "name": "Garden-level flat", "area": "Maadi", "city": "Cairo",
+    "deal": "sale", "price": 3200000, "luxury": false, "beds": 4, "baths": 3, "agent": "sara",
+    "line": "The living room and kitchen face a private garden with room for trees.",
+    "bearing": 0, "main": "down",
+    "rooms": [
+      { "name": "first bedroom", "type": "bed", "rects": [[0, 0, 5, 5]] },
+      { "name": "bathroom", "type": "bath", "rects": [[5, 0, 3, 5]] },
+      { "name": "second bedroom", "type": "bed", "rects": [[8, 0, 5, 5]] },
+      { "name": "small bathroom", "type": "bath", "rects": [[13, 0, 2, 5]] },
+      { "name": "third bedroom", "type": "bed", "rects": [[15, 0, 5, 5]] },
+      { "name": "hall", "type": "hall", "rects": [[0, 5, 20, 2]] },
+      { "name": "main bedroom", "type": "bed", "rects": [[0, 7, 5, 7]] },
+      { "name": "main bathroom", "type": "bath", "rects": [[5, 7, 2, 7]] },
+      { "name": "living room", "type": "living", "rects": [[7, 7, 9, 7]] },
+      { "name": "kitchen", "type": "kitchen", "rects": [[16, 7, 4, 7]] },
+      { "name": "garden", "type": "garden", "rects": [[0, 14, 20, 6]] }
+    ],
+    "doors": [["hall", "first bedroom"], ["hall", "bathroom"], ["hall", "second bedroom"], ["hall", "small bathroom"], ["hall", "third bedroom"], ["hall", "main bedroom"], ["main bedroom", "main bathroom"], ["hall", "living room"], ["living room", "kitchen"], ["living room", "garden"]],
+    "open": [["living room", "kitchen"]]
+  },
+  {
+    "id": "beach-chalet", "name": "Beach chalet", "area": "Ain Sokhna", "city": "Suez",
+    "deal": "rent", "price": 45000, "luxury": true, "beds": 4, "baths": 3, "agent": "nadia",
+    "line": "Three rooms wake up to the sea. The deck is in the shade by late afternoon.",
+    "bearing": 90, "main": "up",
+    "rooms": [
+      { "name": "deck", "type": "deck", "rects": [[2, -5, 16, 5]] },
+      { "name": "living room", "type": "living", "rects": [[5, 0, 10, 7]] },
+      { "name": "main bedroom", "type": "bed", "rects": [[0, 0, 5, 7]] },
+      { "name": "second bedroom", "type": "bed", "rects": [[15, 0, 5, 7]] },
+      { "name": "hall", "type": "hall", "rects": [[0, 7, 20, 2]] },
+      { "name": "third bedroom", "type": "bed", "rects": [[0, 9, 5, 6]] },
+      { "name": "bathroom", "type": "bath", "rects": [[5, 9, 3, 3]] },
+      { "name": "private bathroom", "type": "bath", "rects": [[5, 12, 3, 3]] },
+      { "name": "kitchen", "type": "kitchen", "rects": [[8, 9, 5, 6]] },
+      { "name": "fourth bedroom", "type": "bed", "rects": [[13, 9, 5, 6]] },
+      { "name": "second bathroom", "type": "bath", "rects": [[18, 9, 2, 6]] }
+    ],
+    "doors": [["deck", "living room"], ["living room", "hall"], ["main bedroom", "hall"], ["second bedroom", "hall"], ["hall", "third bedroom"], ["hall", "bathroom"], ["third bedroom", "private bathroom"], ["hall", "kitchen"], ["hall", "fourth bedroom"], ["hall", "second bathroom"]],
+    "open": []
+  },
+  {
+    "id": "morning-studio", "name": "Studio with a balcony", "area": "New Cairo", "city": "Cairo",
+    "deal": "rent", "price": 9500, "luxury": false, "beds": 1, "baths": 1, "agent": "karim",
+    "line": "One bright room with the bed at the quiet end.",
+    "bearing": 270, "main": "down",
+    "rooms": [
+      { "name": "main room", "type": "studio", "rects": [[0, 0, 6, 8]] },
+      { "name": "bathroom", "type": "bath", "rects": [[6, 0, 3, 3]] },
+      { "name": "kitchen", "type": "kitchen", "rects": [[6, 3, 3, 5]] },
+      { "name": "balcony", "type": "deck", "rects": [[0, 8, 6, 2]] }
+    ],
+    "doors": [["main room", "bathroom"], ["main room", "kitchen"], ["main room", "balcony"]],
+    "open": [["main room", "kitchen"]]
+  }
+]

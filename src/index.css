@@ -2,50 +2,53 @@
 @tailwind components;
 @tailwind utilities;
 
+:root {
+  --sky: rgb(211 227 234);
+  --ink: #10241a;
+  --soft: #33463b;
+  --line: rgb(16 36 26 / 0.22);
+  --button: #17452e;
+  --on-button: #ffffff;
+}
+:root[data-night] {
+  --ink: #ffffff;
+  --soft: #e3e8f6;
+  --line: rgb(255 255 255 / 0.3);
+  --button: #ffffff;
+  --on-button: #17233f;
+}
+
 @layer base {
-  * { box-sizing: border-box; margin: 0; padding: 0; }
-  body {
-    background: #F7F6F1;
-    color: #0D0D0D;
-    font-family: 'Instrument Sans', sans-serif;
-    overflow-x: hidden;
-  }
+  html { background: var(--sky); }
+  body { background: var(--sky); color: var(--ink); font-family: 'Instrument Sans Variable', system-ui, sans-serif; }
+  :focus-visible { outline: 3px solid var(--ink); outline-offset: 3px; }
+  @media (prefers-reduced-motion: no-preference) { html { scroll-behavior: smooth; } }
 }
 
-/* Animations */
-@keyframes fadeUp {
-  from { opacity: 0; transform: translateY(30px); }
-  to   { opacity: 1; transform: translateY(0); }
-}
-@keyframes marquee {
-  from { transform: translateX(0); }
-  to   { transform: translateX(-50%); }
-}
-@keyframes pulseDot {
-  0%,100% { box-shadow: 0 0 0 0 rgba(29,111,66,0.35); }
-  50%      { box-shadow: 0 0 0 8px rgba(29,111,66,0); }
+@layer components {
+  .narrow { font-stretch: 75%; font-weight: 600; letter-spacing: -0.025em; line-height: 0.94; text-wrap: balance; }
+  .link { text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 0.25em; }
+  .link:hover { text-decoration-thickness: 2px; }
+  .chip { border: 1px solid var(--line); border-radius: 999px; padding: 0.6rem 1.05rem; }
+  .chip:hover { border-color: var(--ink); }
+  .chip[aria-pressed='true'] { background: var(--button); border-color: var(--button); color: var(--on-button); }
 }
 
-.anim-hidden { opacity: 0; }
-.animate-fadeUp { animation: fadeUp 0.6s ease forwards; }
+/* The range input is invisible and sits on top of the drawn arc, so dragging, tapping and the arrow
+   keys all come from the browser. Half a thumb of overhang on each side lines the two up. */
+.sun-range { --thumb: 44px; position: absolute; top: 0; left: calc(var(--thumb) / -2); width: calc(100% + var(--thumb)); height: 100%; margin: 0; opacity: 0; cursor: grab; appearance: none; touch-action: pan-y; }
+.sun-range:active { cursor: grabbing; }
+.sun-range::-webkit-slider-thumb { appearance: none; width: var(--thumb); height: 180px; }
+.sun-range::-moz-range-thumb { width: var(--thumb); height: 180px; border: 0; }
+.sun-range:focus-visible ~ .sun-disc { outline: 3px solid var(--ink); outline-offset: 4px; }
 
-.delay-100 { animation-delay: 0.1s; }
-.delay-200 { animation-delay: 0.2s; }
-.delay-300 { animation-delay: 0.3s; }
-.delay-400 { animation-delay: 0.4s; }
-.delay-600 { animation-delay: 0.6s; }
-.delay-800 { animation-delay: 0.8s; }
-.delay-1000{ animation-delay: 1.0s; }
+.notice::backdrop { background: rgb(10 20 16 / 0.55); }
+.notice[open] { animation: notice-in 0.5s cubic-bezier(0.2, 0.8, 0.2, 1); }
+.notice-light { animation: light-in 1.4s 0.15s cubic-bezier(0.2, 0.7, 0.2, 1) both; }
+@keyframes notice-in { from { opacity: 0; transform: translateY(24px); } }
+/* The window's patch of sun slides across the panel as it opens. */
+@keyframes light-in { from { transform: translateX(-70%) skewX(-32deg); opacity: 0; } }
 
-.animate-marquee { animation: marquee 22s linear infinite; }
-.animate-pulseDot { animation: pulseDot 2s infinite; }
-
-/* Image hover zoom */
-.img-zoom { overflow: hidden; }
-.img-zoom img { transition: transform 0.5s ease; display: block; }
-.img-zoom:hover img { transform: scale(1.06); }
-
-/* Scrollbar */
-::-webkit-scrollbar { width: 6px; }
-::-webkit-scrollbar-track { background: #F7F6F1; }
-::-webkit-scrollbar-thumb { background: #1D6F4240; border-radius: 3px; }
+@media (prefers-reduced-motion: reduce) {
+  .notice[open], .notice-light { animation: none; }
+}

@@ -1,0 +1,17 @@
+<!-- Run `npm run dev`, open /posters.html, and save each picture into src/assets/models/ after changing a floor plan.
+     Not part of the production build. -->
+<!DOCTYPE html>
+<title>Nestly posters</title>
+<script type="module">
+  import { createEngine } from '/src/model/engine.js'
+  import { HOMES } from '/src/lib/plan.js'
+  const engine = createEngine()
+  for (const { id } of HOMES) {
+    const canvas = Object.assign(document.createElement('canvas'), { width: 968, height: 800 })
+    engine.draw(canvas, id, { hour: 16 })
+    const link = Object.assign(document.createElement('a'), { href: canvas.toDataURL('image/webp', 0.82), download: `${id}.webp`, title: id })
+    link.append(Object.assign(new Image(400), { src: link.href, alt: id }))
+    document.body.append(link)
+  }
+  document.body.dataset.ready = ''
+</script>
