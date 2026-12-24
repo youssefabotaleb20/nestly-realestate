@@ -1,23 +1,19 @@
-export default function Footer() {
+import { PORTFOLIO_URL } from '../lib/links'
+
+export default function Footer({ onNotice }) {
   return (
-    <footer id="contact" className="bg-[#0D0D0D] border-t border-white/[0.08] py-10 px-6 md:px-10">
-      <div className="max-w-7xl mx-auto flex flex-col md:flex-row items-center justify-between gap-5">
-        <div className="font-syne text-[1.2rem] font-extrabold text-[#F7F6F1] tracking-tight">
-          Nest<span className="text-[#1D6F42]">ly</span>
+    <footer className="bg-cypress text-white">
+      <div className="mx-auto grid max-w-[1440px] gap-10 px-5 pb-32 pt-16 md:grid-cols-12 md:px-10">
+        <p className="narrow text-5xl md:col-span-5">Nestly is a portfolio project</p>
+        <div className="grid max-w-[58ch] gap-4 leading-relaxed md:col-span-7">
+          <p>Youssef Abotaleb designed and built it. The homes, prices and agents are invented, and nothing here can be bought or rented.</p>
+          <p>The sun is calculated for Cairo on an equinox day. It ignores neighbouring buildings and trees.</p>
+          <p className="flex flex-wrap gap-x-7 gap-y-1">
+            <a href={PORTFOLIO_URL} target="_blank" rel="noopener noreferrer" className="link py-1.5 font-semibold">See Youssef’s portfolio</a>
+            <button type="button" onClick={onNotice} className="link py-1.5">About this demo</button>
+            <a href="#top" className="link py-1.5">Back to the top</a>
+          </p>
         </div>
-        <div className="flex flex-wrap gap-6 justify-center">
-          {[
-            { label: 'Listings', href: '#listings' },
-            { label: 'Agents', href: '#agents' },
-            { label: 'Back to top', href: '#top' },
-            { label: 'Built by Youssef Abotaleb ↗', href: 'https://youssefabotaleb20.github.io/Portfolio/', external: true },
-          ].map((l) => (
-            <a key={l.label} href={l.href} {...(l.external ? { target: '_blank', rel: 'noopener noreferrer' } : {})} className="text-[#F7F6F1]/40 text-[0.82rem] font-instrument no-underline hover:text-[#F7F6F1] transition-colors">
-              {l.label}
-            </a>
-          ))}
-        </div>
-        <span className="text-[#F7F6F1]/25 text-[0.78rem] font-instrument">© 2025 Nestly. All rights reserved.</span>
       </div>
     </footer>
   )
